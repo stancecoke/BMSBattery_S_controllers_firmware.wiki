@@ -5,14 +5,17 @@ Welcome to the BMSBattery_S_controllers_firmware wiki!
 [German](https://www.pedelecforum.de/wiki/doku.php?id=elektrotechnik:open_source_firmware_fuer_sxxs_ktxx_-controller)
 
 **FAQs**
+
 **Q:** Can I use a KT36/48 ZWS type controller
 
 **A:** No, it has no phase current sensor, use KT36/48 SVP type
 
 
+
 **Q:** Can I use the controller without a display?
 
 **A:** Yes, you have to connect the red to the blue wire of the display connector to switch on the system. If you have no switch in your battery, you can install a little switch to the display connector, the current on the blue wire is quite small, so you don't need a big switch.
+
 
 
 **Q:** The motor doesn't turn, just makes noise and draws current.

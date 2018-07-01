@@ -6,10 +6,15 @@ Welcome to the BMSBattery_S_controllers_firmware wiki!
 
 **FAQs**
 **Q:** Can I use a KT36/48 ZWS type controller
+
 **A:** No, it has no phase current sensor, use KT36/48 SVP type
 
+
 **Q:** Can I use the controller without a display?
+
 **A:** Yes, you have to connect the red to the blue wire of the display connector to switch on the system. If you have no switch in your battery, you can install a little switch to the display connector, the current on the blue wire is quite small, so you don't need a big switch.
 
+
 **Q:** The motor doesn't turn, just makes noise and draws current.
+
 **A:** Make sure, that you have chosen the right hall- and phasewire combination. There are many [possible combinations](https://endless-sphere.com/forums/viewtopic.php?p=711261#p711261), only one works properly. It's strongly recommented to find the right combination with the original firmware before flashing the custom firmware! If the motor still doesn't start, try different values for _Motor specific angle_. Try in both direction in steps of 5

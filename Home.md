@@ -1,7 +1,9 @@
 Welcome to the BMSBattery_S_controllers_firmware wiki!
 
 **Tutorials**
+
 [English](https://opensourceebikefirmware.bitbucket.io/windows_instructions/)
+
 [German](https://www.pedelecforum.de/wiki/doku.php?id=elektrotechnik:open_source_firmware_fuer_sxxs_ktxx_-controller)
 
 **FAQs**
@@ -10,6 +12,8 @@ Welcome to the BMSBattery_S_controllers_firmware wiki!
 
 **A:** No, it has no phase current sensor, use KT36/48 SVP type
 
+
+***
 
 
 **Q:** Can I use the controller without a display?

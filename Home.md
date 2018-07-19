@@ -30,7 +30,7 @@ Welcome to the BMSBattery_S_controllers_firmware wiki!
 
 If not, please adapt the first line of the start_compiling.bat according to your file system.
 
-2. 1. Please check, if the STVP_CmdLine.exe is located in this path
+2. Please check, if the STVP_CmdLine.exe is located in this path
 
 `C:\Program Files (x86)\STMicroelectronics\st_toolset\stvp`
 

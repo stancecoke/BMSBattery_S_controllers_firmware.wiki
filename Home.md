@@ -19,7 +19,7 @@ Welcome to the BMSBattery_S_controllers_firmware wiki!
 ***
 **Q:** The motor doesn't turn, just makes noise and draws current.
 
-**A:** Make sure, that you have chosen the right hall- and phasewire combination. There are many [possible combinations](https://endless-sphere.com/forums/viewtopic.php?p=711261#p711261), only one works properly. It's strongly recommented to find the right combination with the original firmware before flashing the custom firmware! If the motor still doesn't start, try different values for _Motor specific angle_. Try in both directions in steps of 5
+**A:** Make sure, that you have chosen the right hall- and phasewire combination. There are many [possible combinations](https://endless-sphere.com/forums/viewtopic.php?p=711261#p711261), only one works properly. If the motor still doesn't start, try different values for _Motor specific angle_. Try in both directions in steps of 5
 
 ***
 **Q:** The command window shows errors while compiling and/or flashing.

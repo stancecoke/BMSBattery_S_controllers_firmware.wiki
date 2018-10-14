@@ -1,9 +1,10 @@
 Welcome to the BMSBattery_S_controllers_firmware wiki!
 
-**Tutorials**
+**Tutorial**
 
 See pages 01 ... 05
 
+A tutorial in german language is available also:
 [German](https://www.pedelecforum.de/wiki/doku.php?id=elektrotechnik:open_source_firmware_fuer_sxxs_ktxx_-controller)
 
 ***

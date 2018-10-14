@@ -2,7 +2,7 @@ Welcome to the BMSBattery_S_controllers_firmware wiki!
 
 **Tutorials**
 
-See pages 01 ... 06
+See pages 01 ... 05
 
 [German](https://www.pedelecforum.de/wiki/doku.php?id=elektrotechnik:open_source_firmware_fuer_sxxs_ktxx_-controller)
 

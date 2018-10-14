@@ -13,7 +13,7 @@ Then Blueosec can be started. First the main screen appears. Here different para
 
 By wiping to the left you get to the settings. First of all it is important to select the BT module from the list of available BT devices. The setting options are mostly self-explanatory or analogous to the functions in the Java Tool. However, the scaling of the values is not always identical to those in the Java Tool. By wiping upwards you can scroll down to the other options. More detailed information will follow. (hopefully :-))
 
-![settings screen](https://www.pedelecforum.de/wiki/lib/exe/detail.php?id=elektrotechnik%3Abluosec&media=elektrotechnik:bluosec_right_screen.png)
+![settings screen](https://www.pedelecforum.de/wiki/lib/exe/fetch.php?w=400&tok=f181e8&media=elektrotechnik:bluosec_right_screen.png)
 
 Wiping to the right from the main screen gives you a live view of other parameters that can help you optimize your settings.
 

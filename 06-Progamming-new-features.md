@@ -1,4 +1,3 @@
-PROGRAMMING NEW FEATURES
 If the user wants to implement his own features, he can change the source code of the project himself. In principle, any text editor can be used for this purpose. However, I recommend the use of Eclipse, see chapter #3, because the code is displayed in a much clearer way and calls of variables and functions can be made visible by mouse click.
 
 1. Start Eclipse by double-clicking on eclipse. exe. You will be asked for the "Workspace" location, just confirm it.

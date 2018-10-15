@@ -31,4 +31,4 @@ A tutorial in german language is available also:
 
 `C:\Program Files (x86)\STMicroelectronics\st_toolset\stvp`
 
-If not, please adapt the first line of the start_compiling.bat according to your file system.
+If not, please adapt the first line of the start_compiling.bat and write_optionbytes.bat according to your file system.

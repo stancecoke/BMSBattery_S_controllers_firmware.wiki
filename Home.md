@@ -25,11 +25,7 @@ A tutorial in german language is available also:
 ***
 **Q:** The command window shows errors while compiling and/or flashing.
 
-**A:** 1. Please check, if the SDCC.exe (3.7.0) is located in this path
-
-`C:\SDCC\usr\local\bin`
-
-If not, please adapt the first line of the start_compiling.bat according to your file system.
+**A:** 1. Please make sure, that you've activated the option to set the path automatically during the SDCC installation process.
 
 2. Please check, if the STVP_CmdLine.exe is located in this path
 

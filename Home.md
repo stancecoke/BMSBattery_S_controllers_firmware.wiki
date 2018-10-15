@@ -12,7 +12,7 @@ A tutorial in german language is available also:
 
 **Q:** Can I use a KT36/48 ZWS type controller
 
-**A:** No, it has no phase current sensor, use KT36/48 SVP type
+**A:** As the ZWS type has no phase current sensor, you can't use the simplified FOC with it. You can disable FOC in the setup, but the motor will not run with best efficiency in this case. Much energy will be blown into heat.  It's better to use KT36/48 SVP type.
 ***
 **Q:** Can I use the controller without a display?
 

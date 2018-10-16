@@ -1,5 +1,5 @@
-### Welcome to OSEC!
-## **O**pen **S**ource **E**-Bike **C**ontroller
+# Welcome to OSEC!
+## Open Source E-Bike Controller
 
 **Tutorial**
 

@@ -1,4 +1,4 @@
-# Configuring the Controller
+## Configuring the Controller
 
 Initial configuration of the controller is done via config.h parameters.
 
@@ -18,7 +18,7 @@ The tool is started by double-clicking on "OSEC Parameter Configurator. jar" in 
 
 ![](https://www.pedelecforum.de/wiki/lib/exe/fetch.php?w=800&tok=e4a899&media=elektrotechnik:crome-b.png)
 
-## General parameter settings:  
+### General parameter settings:  
 
 * **Number of PAS magnets**: Number of magnets in the PAS disk. Required for correct calculation of the cadence  
 
@@ -68,7 +68,7 @@ The tool is started by double-clicking on "OSEC Parameter Configurator. jar" in 
 
 * **Ramp end: Duration** of time between two PAS pulses in 64µs (48µs for Motor speed = High), which belongs to the desired limit cadence in torque simulation mode. Value = 60/ ((Wish cadence in 1/min)*Number of PAS magnets*64µs). Example calculation for a limit cadence of 60/min: 60/ (60*16*0,000064)=977  
 
-* **Ramp start: ** maximum time that is still fed into the calculation (this influences how fast the startup response is after a standstill)
+* **Ramp start:** maximum time that is still fed into the calculation (this influences how fast the startup response is after a standstill)
 
 * **TQ Calib**: Factor for calculating the torque sensor support. Calibration factors of the measurement chain are summarized here. Greater value: More support with equal human performance. The value is internally offset with the percentage defined in the Assist level.
 
@@ -103,7 +103,7 @@ The tool is started by double-clicking on "OSEC Parameter Configurator. jar" in 
 4. battery voltage (10bit AD converter value)  
 5. advance angle
 
-## Ride Options:
+### Ride Options:
 
 * **Bypass PI controll regen @low speed**: This improves the regeneration rate at low speeds, more or less the opposite to "Speed influences Regen Rate"
 
@@ -126,7 +126,7 @@ The tool is started by double-clicking on "OSEC Parameter Configurator. jar" in 
 * **Dynamic Assist Level**: Using the throttle for a longer period of time will automatically increase the assist factor a bit. After the throttle is released, the assist factor will slowly ramp down again.
 
 
-## Expert settings, please only change these values if you know what you are doing!
+### Expert settings, please only change these values if you know what you are doing!
 
 * **Hall Angle 4:** Defines the rotor angle assigned to Hall pattern 4. Usually does not need to be changed. This can be used to compensate for manufacturing inaccuracies in the Hall sensor positioning, which can manifest themselves, for example, in noisy running or vibrations. In the BluOsec App, the phase current display indicates in which direction the angle must be changed in order to achieve a smoother run.
 

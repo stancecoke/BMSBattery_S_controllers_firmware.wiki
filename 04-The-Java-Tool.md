@@ -42,6 +42,8 @@ The tool is started by double-clicking on "OSEC Parameter Configurator. jar" in 
 
 * **Battery Current cal a**: Factor a in the calibration function. 1A = a/10 * ADC value. Required for internal calculation of the current from the 10bit ADC value. Only needs to be changed if the calibration obviously does not fit with the preset values.
 
+* **Battery Voltage Calibration:** Used for internal calculation of the voltage from the 8bit ADC value. Must only be changed if the calibration with the preset values obviously does not fit.
+
 * **Temperature cal a**: Factor a in the calibration function temperature in °C = a * ADC value + b. For temperature calculation from external sensor connected to pad X4 and GND. Temperature is shown in the LCD3 but not processed to reduce power if temperature is getting to high actually.
 
 * **Temperature cal b**: Factor b in the calibration function temperature in °C = a * ADC value + b. Default values are for a [KTY84](https://endless-sphere.com/forums/viewtopic.php?p=1395558#p1395558) sensor.  
@@ -123,6 +125,18 @@ The tool is started by double-clicking on "OSEC Parameter Configurator. jar" in 
 
 * **PWM off @freeride**: Highly experimental!
 
+* **Enable rotor angle correction:** The automatic adjustment of the advance angle is activated. If a CFB type is used, the option must remain deactivated. The controller will then not run at optimum efficiency and generate unnecessary heat.
+
+
+
+##Expert settings, please only change these values if you know what you are doing!
+
+* **Hall Angle 4:** Defines the rotor angle assigned to Hall pattern 4. Usually does not need to be changed. This can be used to compensate for manufacturing inaccuracies in the Hall sensor positioning, which can manifest themselves, for example, in noisy running or vibrations. In the BluOsec App, the phase current display indicates in which direction the angle must be changed in order to achieve a smoother run.
+
+* **Hall Angle 1 ... 6:** analog Hall Angle 4
+
+* **Correction Angle:** This is the angle at which the Advance Angle is automatically adjusted. In case of doubt set to 127!
+
 ## Actual flashing:
 
 **Write eeprom magic byte checkbox**: Will reset saved values in the controller (all changed "grey" options are reverted back to flashed defaults)
@@ -130,3 +144,5 @@ The tool is started by double-clicking on "OSEC Parameter Configurator. jar" in 
 **Write Configuration button**: The set parameters are written to the file "config. h" and the compilation of the code and then the flash process is started. The controller must be connected to the STLink-V2. Flashing can be observed by the blinking LED in the STLink-V2.  
 
 **Write Option Bytes button**: Remove the write protection of a new controller. Attention, this function deletes the original firmware of Kunteng and cannot be undone! This function only has to be executed once per controller.
+
+

@@ -86,6 +86,8 @@ The tool is started by double-clicking on "OSEC Parameter Configurator. jar" in 
 
 * **Motor Speed** -> High: PWM frequency 20.833 kHz, for very fast rotating motors  
 
+* **Enable rotor angle correction:** The automatic adjustment of the advance angle is activated. If a ZVS type is used, the option must remain deactivated. The controller will then not run at optimum efficiency and generate unnecessary heat.
+
 * **Display Type -> None**: No display support.
 
 * **Display Type -> BluOsec**: Bluetooth module needed & Android App. see "Supported Displays" below.
@@ -123,11 +125,6 @@ The tool is started by double-clicking on "OSEC Parameter Configurator. jar" in 
 
 * **Dynamic Assist Level**: Using the throttle for a longer period of time will automatically increase the assist factor a bit. After the throttle is released, the assist factor will slowly ramp down again.
 
-* **PWM off @freeride**: Highly experimental!
-
-* **Enable rotor angle correction:** The automatic adjustment of the advance angle is activated. If a CFB type is used, the option must remain deactivated. The controller will then not run at optimum efficiency and generate unnecessary heat.
-
-
 
 ##Expert settings, please only change these values if you know what you are doing!
 
@@ -136,6 +133,8 @@ The tool is started by double-clicking on "OSEC Parameter Configurator. jar" in 
 * **Hall Angle 1 ... 6:** analog Hall Angle 4
 
 * **Correction Angle:** This is the angle at which the Advance Angle is automatically adjusted. In case of doubt set to 127!
+
+* **PWM off @freeride**: Highly experimental!
 
 ## Actual flashing:
 

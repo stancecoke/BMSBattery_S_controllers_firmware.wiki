@@ -128,7 +128,7 @@ The tool is started by double-clicking on "OSEC Parameter Configurator. jar" in 
 
 ### Expert settings, please only change these values if you know what you are doing!
 
-* **Hall Angle 4:** Defines the rotor angle assigned to Hall pattern 4. Usually does not need to be changed. This can be used to compensate for manufacturing inaccuracies in the Hall sensor positioning, which can manifest themselves, for example, in noisy running or vibrations. In the BluOsec App, the phase current display indicates in which direction the angle must be changed in order to achieve a smoother run.
+* **Hall Angle 4:** Defines the rotor angle assigned to Hall pattern 4. Usually does not need to be changed. This can be used to compensate for manufacturing inaccuracies in the Hall sensor positioning, which can manifest themselves, for example, in noisy running or vibrations. In the BluOsec App, the phase current display indicates in which direction the angle must be changed in order to achieve a smoother run. In the hall order diagram there are also suggestions on how to change the angles (left column) based on actual pwm cycyles in each phase (right column)
 
 * **Hall Angle 1 ... 6:** analog Hall Angle 4
 

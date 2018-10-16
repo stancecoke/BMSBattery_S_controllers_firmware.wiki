@@ -126,7 +126,7 @@ The tool is started by double-clicking on "OSEC Parameter Configurator. jar" in 
 * **Dynamic Assist Level**: Using the throttle for a longer period of time will automatically increase the assist factor a bit. After the throttle is released, the assist factor will slowly ramp down again.
 
 
-##Expert settings, please only change these values if you know what you are doing!
+## Expert settings, please only change these values if you know what you are doing!
 
 * **Hall Angle 4:** Defines the rotor angle assigned to Hall pattern 4. Usually does not need to be changed. This can be used to compensate for manufacturing inaccuracies in the Hall sensor positioning, which can manifest themselves, for example, in noisy running or vibrations. In the BluOsec App, the phase current display indicates in which direction the angle must be changed in order to achieve a smoother run.
 
@@ -134,7 +134,7 @@ The tool is started by double-clicking on "OSEC Parameter Configurator. jar" in 
 
 * **Correction Angle:** This is the angle at which the Advance Angle is automatically adjusted. In case of doubt set to 127!
 
-* **PWM off @freeride**: Highly experimental!
+* **PWM off @freeride**: not implemented yet!
 
 ## Actual flashing:
 

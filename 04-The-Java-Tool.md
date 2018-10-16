@@ -132,9 +132,9 @@ The tool is started by double-clicking on "OSEC Parameter Configurator. jar" in 
 
 * **Hall Angle 1 ... 6:** analog Hall Angle 4
 
-* **Correction Angle:** This is the angle at which the Advance Angle is automatically adjusted. In case of doubt set to 127!
+* **Correction Angle:** This is the angle at which the Advance Angle is automatically adjusted. In case of doubt set to 85!
 
-* **PWM off @freeride**: not implemented yet!
+* **PWM off @freerunning**: not implemented yet!
 
 ## Actual flashing:
 

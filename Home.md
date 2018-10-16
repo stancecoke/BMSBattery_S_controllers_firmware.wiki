@@ -1,4 +1,5 @@
-Welcome to the OSEC Homepage!
+### Welcome to OSEC!
+## **O**pen **S**ource **E**-Bike **C**ontroller
 
 **Tutorial**
 

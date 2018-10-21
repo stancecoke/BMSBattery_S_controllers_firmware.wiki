@@ -93,6 +93,4 @@ ui8_regen_throttle	ADC-reading from pad X4 (8bit resolution)
 
 cheatstate	recent status of cheat procedure, normally zero, 5 if offroad mode is activated
 
-ui8_control_state	
-
-![Controle State Xnyle](https://www.pedelecforum.de/wiki/lib/exe/fetch.php?w=800&tok=f176e7&media=elektrotechnik:control_state_xnyle.png)
+ui8_control_state see 08.

@@ -72,15 +72,25 @@ you have to edit this line in the main.c to set the parameters you want to get p
 List of available parameters (not complete):
 
 ui16_setpoint	duty cycle (0...255)
+
 uint32_current_target	target for battery current, calculation see chapter 4, input for PI-controller
+
 ui16_BatteryCurrent	ADC-reading of recent battery current (10bit resolution), calculation see chapter 4, input for PI-controller
+
 ui16_PAS	number of fast loop timer interrupts between two PAS interrupts
+
 ui16_sum_torque	ADC-Reading of throttle input pin in Throttle and Torque-Simulation mode, sum of ADC Reading per PAS impulse for one pedal revolution (8bit ADC resolution)
+
 ui32_SPEED_km_h	speed from external sensor x 1000
+
 ui8_position_correction_value	advance angle from simplyfied FOC
+
 ui16_motor_speed_erps	electric revolutions per second
+
 ui16_adc_read_battery_voltage()	ADC-reading of battery voltage (10bit resolution)
+
 ui8_regen_throttle	ADC-reading from pad X4 (8bit resolution)
+
 cheatstate	recent status of cheat procedure, normally zero, 5 if offroad mode is activated
 ui8_control_state	
 0    booting

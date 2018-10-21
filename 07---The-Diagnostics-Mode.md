@@ -59,15 +59,18 @@ Blueterm settings
 
 you have to edit this line in the main.c to set the parameters you want to get printed. Use following format tags:
 
+
  %u    unsigned 8 and 16 bit numbers 
+
  %lu    unsigned 32 bit numbers
+
  %d    signed 8 and 16 bit numbers
 
 \r\n    CR+LF
 
-#ifdef DIAGNOSTICS
-     printf("%u, %lu, %u, %u, %u, %u\r\n", ui16_setpoint, uint32_current_target, ui16_BatteryCurrent, ui16_PAS, ui16_sum_torque, (uint16_t) ui32_SPEED_km_h);
-#endif
+`#ifdef DIAGNOSTICS`
+     `printf("%u, %lu, %u, %u, %u, %u\r\n", ui16_setpoint, uint32_current_target, ui16_BatteryCurrent, ui16_PAS, ui16_sum_torque, (uint16_t) ui32_SPEED_km_h);`
+`#endif`
 
 List of available parameters (not complete):
 

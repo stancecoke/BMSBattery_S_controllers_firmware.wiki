@@ -10,8 +10,8 @@ https://www.wikihow.com/Read-Binary
 
 When not braking, bits have the following meaning:
 
-* 1 you are in torquesimulation and pedaling slower then ramp end
-* 2 you are in torquesimulation and pedaling faster then ramp end
+* 1 you are in torquesimulation and pedaling slower than ramp end
+* 2 you are in torquesimulation and pedaling faster than ramp end
 * 4 you are in torquesensor mode
 * 8 throttle / torquesensor factor is influenced by speed (*ui8_speedlimit_kph*)
 * 16 throttle / torquesensor currecntly overrides torque simulatiom / cadence

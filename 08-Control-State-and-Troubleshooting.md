@@ -8,7 +8,7 @@ In the BluOSEC App you can watch the state field after swiping vertically over t
 Control state is to be considered bitwise. If you don't understand what that means, take a look here:
 https://www.wikihow.com/Read-Binary
 
-When not braking, bits have the following meaning:
+### When not braking, bits have the following meaning:
 
 * 1 you are in torquesimulation and pedaling slower than ramp end
 * 2 you are in torquesimulation and pedaling faster than ramp end
@@ -23,5 +23,16 @@ When not braking, bits have the following meaning:
 
 Example: 34 is 32+2 meaning you are:
 
-** in torquesimulation and pedaling faster than ramp end
-** overspeed and power output is being ramped down
+1. in torquesimulation and pedaling faster than ramp end
+2. overspeed and power output is being ramped down
+
+### When braking, bits have to be subtracted from 255 and have the following meaning:
+
+* -1 digital regeneration is activated
+* -2 analog regeneration (via x4 throttle) is activated
+* -4 speed influences regen is active and regen is ramped down below speed threshold
+* -8 regen is being optimized @ low speed (only tested with BionX IGH)
+
+### Special codes
+* 255 alone means PWM got turned off due to undervoltage.
+* 0 alone means the erps limit (depending on motor something >60-100kph) was reached

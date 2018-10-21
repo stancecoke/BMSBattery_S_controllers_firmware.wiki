@@ -48,7 +48,9 @@ HTerm settings
 - the data sent from the controller will be shown on the screen if the module is connected
 - to log the data for later analyzing open the menu again an press the start logging button. To stop again, open menu, press stopp logging. The log file can be found directly in the main folder of your android data section. 
 
-![BTerm Screenshot 1](https://opensourceebikefirmware.bitbucket.io/windows_instructions/images/BlueTerm%20setup.PNG)![BTerm Screenshot 2](https://opensourceebikefirmware.bitbucket.io/windows_instructions/images/BlueTerm%20setup.PNG)
+![BTerm Screenshot 1](https://opensourceebikefirmware.bitbucket.io/windows_instructions/images/BlueTerm%20setup.PNG)
+
+
 Blueterm settings
 
 ------------------------------------------
@@ -80,18 +82,33 @@ ui16_motor_speed_erps	electric revolutions per second
 ui16_adc_read_battery_voltage()	ADC-reading of battery voltage (10bit resolution)
 ui8_regen_throttle	ADC-reading from pad X4 (8bit resolution)
 cheatstate	recent status of cheat procedure, normally zero, 5 if offroad mode is activated
-ui8_control_state	0    booting
+ui8_control_state	
+0    booting
+
 1    linear regen
+
 2    undervoltage
+
 3    brake/digital regen
+
 4    erps limiting
+
 5    PAS timeout
+
 6    power in torquesensor mode
+
 7    power in throttle mode
+
 8    phase current limiting
+
 9    power in torquesimulation mode
+
 10    throttle override
+
 11    speedlimit cut internal sensor
+
 12    speedlimit ramp down internal sensor
+
 13    speedlimit cut external sensor
+
 14    speedlimit ramp down external sensor

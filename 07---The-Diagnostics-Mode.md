@@ -92,7 +92,9 @@ ui16_adc_read_battery_voltage()	ADC-reading of battery voltage (10bit resolution
 ui8_regen_throttle	ADC-reading from pad X4 (8bit resolution)
 
 cheatstate	recent status of cheat procedure, normally zero, 5 if offroad mode is activated
+
 ui8_control_state	
+
 0    booting
 
 1    linear regen

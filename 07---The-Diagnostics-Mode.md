@@ -23,7 +23,7 @@ Wiring
 2. Using USB-UART-Converter with HTerm on a windows system.
 
 
-- Download and unpack HTerm
+- Download and unpack [HTerm](https://www.heise.de/download/product/hterm-53283/download)
 - Plug in the USB-UART converter. It should install automatically.  An virtual com-port is created, you can check the port number in the device-manager (right-click on windows-start-symbol --> device manager --> Ports (COM & LTP))
 - Start HTerm by doubleclick on HTerm.exe (at the location, you have  unpacked it)
 1. select the COM port of the converter
@@ -35,7 +35,6 @@ If you switch on the controller now, you should see the data sent from the contr
 
 ![HTerm Screenshot](https://opensourceebikefirmware.bitbucket.io/windows_instructions/images/HTerm%20settings.PNG)
 
-HTerm settings
 ------------------------------------------
 
 2. Using the HC-05 Bluetooth Module with the BlueTerm-App on an android smartphone.
@@ -68,11 +67,11 @@ you have to edit this line in the main.c to set the parameters you want to get p
 
 \r\n    CR+LF
 
-`#ifdef DIAGNOSTICS
+`#ifdef DIAGNOSTICS`
 
-     printf("%u, %lu, %u, %u, %u, %u\r\n", ui16_setpoint, uint32_current_target, ui16_BatteryCurrent, ui16_PAS, ui16_sum_torque, (uint16_t) ui32_SPEED_km_h);
+     `printf("%u, %lu, %u, %u, %u, %u\r\n", ui16_setpoint, uint32_current_target, ui16_BatteryCurrent, ui16_PAS, ui16_sum_torque, (uint16_t) ui32_SPEED_km_h);`
 
-#endif`
+`#endif`
 
 List of available parameters (not complete):
 

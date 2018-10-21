@@ -95,32 +95,4 @@ cheatstate	recent status of cheat procedure, normally zero, 5 if offroad mode is
 
 ui8_control_state	
 
-0    booting
-
-1    linear regen
-
-2    undervoltage
-
-3    brake/digital regen
-
-4    erps limiting
-
-5    PAS timeout
-
-6    power in torquesensor mode
-
-7    power in throttle mode
-
-8    phase current limiting
-
-9    power in torquesimulation mode
-
-10    throttle override
-
-11    speedlimit cut internal sensor
-
-12    speedlimit ramp down internal sensor
-
-13    speedlimit cut external sensor
-
-14    speedlimit ramp down external sensor
+![Controle State Xnyle](https://www.pedelecforum.de/wiki/lib/exe/fetch.php?w=800&tok=f176e7&media=elektrotechnik:control_state_xnyle.png)

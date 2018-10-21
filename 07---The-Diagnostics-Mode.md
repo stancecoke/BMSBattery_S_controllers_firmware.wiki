@@ -68,9 +68,11 @@ you have to edit this line in the main.c to set the parameters you want to get p
 
 \r\n    CR+LF
 
-`#ifdef DIAGNOSTICS`
-     `printf("%u, %lu, %u, %u, %u, %u\r\n", ui16_setpoint, uint32_current_target, ui16_BatteryCurrent, ui16_PAS, ui16_sum_torque, (uint16_t) ui32_SPEED_km_h);`
-`#endif`
+`#ifdef DIAGNOSTICS
+
+     printf("%u, %lu, %u, %u, %u, %u\r\n", ui16_setpoint, uint32_current_target, ui16_BatteryCurrent, ui16_PAS, ui16_sum_torque, (uint16_t) ui32_SPEED_km_h);
+
+#endif`
 
 List of available parameters (not complete):
 

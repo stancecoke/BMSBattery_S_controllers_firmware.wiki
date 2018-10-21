@@ -20,3 +20,8 @@ When not braking, bits have the following meaning:
 * 128 phase current limiting
 * 256 *ui32_dutycycle* is set to zero via *ui16_aca_experimental_flags* (experimental, dangerous, only for finding the correct motor angle while tudning the wheel by hand)
 * 512 experimental PWM power of is enabled
+
+Example: 34 is 32+2 meaning you are:
+
+** in torquesimulation and pedaling faster than ramp end
+** overspeed and power output is being ramped down

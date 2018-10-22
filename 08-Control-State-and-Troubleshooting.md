@@ -13,8 +13,8 @@ https://www.wikihow.com/Read-Binary
 * 1 you are in torquesimulation and pedaling slower than ramp end
 * 2 you are in torquesimulation and pedaling faster than ramp end
 * 4 you are in torquesensor mode
-* 8 throttle / torquesensor factor is influenced by speed (*ui8_speedlimit_kph*)
-* 16 throttle / torquesensor currecntly overrides torque simulatiom / cadence
+* 8 throttle / torquesensor factor is influenced by assist level
+* 16 throttle / torquesensor currently overrides torque simulatiom / cadence
 * 32 overspeed ramp down
 * 64 max battery current limiting
 * 128 phase current limiting

@@ -18,8 +18,8 @@ https://www.wikihow.com/Read-Binary
 * 32 overspeed ramp down
 * 64 max battery current limiting
 * 128 phase current limiting
-* 256 *ui32_dutycycle* is set to zero via *ui16_aca_experimental_flags* (experimental, dangerous, only for finding the correct motor angle while tudning the wheel by hand)
-* 512 experimental PWM power of is enabled
+* 256 *ui32_dutycycle* is set to zero via *ui16_aca_experimental_flags* (experimental, dangerous, only for finding the correct motor angle while turning the wheel by hand)
+* 512 experimental PWM power off is enabled
 
 Example: 34 is 32+2 meaning you are:
 

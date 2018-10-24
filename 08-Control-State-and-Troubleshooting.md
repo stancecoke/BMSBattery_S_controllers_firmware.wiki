@@ -36,3 +36,6 @@ Example: 34 is 32+2 meaning you are:
 ### Special codes
 * 255 alone means PWM got turned off due to undervoltage.
 * 0 alone means the erps limit (depending on motor something >60-100kph) was reached
+
+There is the tool OSEC State Translator in the repo, that helps to unterstand the state code.
+![OSEC State Translator](https://www.pedelecforum.de/wiki/lib/exe/fetch.php?cache=&w=492&h=671&tok=5e5e72&media=elektrotechnik:osec_state_translator.png)

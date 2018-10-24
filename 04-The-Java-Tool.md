@@ -38,7 +38,7 @@ The tool is started by double-clicking on "OSEC Parameter Configurator. jar" in 
 
 * **Undervoltage limit**: Undervoltage cutoff value. Calculation: Value in volts times 3.7. example: 34.3V * 3.7 = 127  
 
-* **Motor specific angle**: with this value the timing of the motor control can be changed. As a result, manufacturing inaccuracies of the Hall sensor positions in the motor can be compensated. Only change if the motor starts badly.  
+* **Motor specific angle**: with this value the timing of the motor control can be changed. As a result, manufacturing inaccuracies of the Hall sensor positions in the motor can be compensated. Only change if the motor starts badly. If unsure start with 0 **(this has changed recently from 213, default angle is no longer -60° but 0°)**  
 
 * **Battery Current cal a**: Factor a in the calibration function. 1A = a/10 * ADC value. Required for internal calculation of the current from the 10bit ADC value. Only needs to be changed if the calibration obviously does not fit with the preset values.
 
@@ -132,7 +132,7 @@ The tool is started by double-clicking on "OSEC Parameter Configurator. jar" in 
 
 * **Hall Angle 1 ... 6:** analog Hall Angle 4
 
-* **Correction Angle:** This is the angle at which the Advance Angle is automatically adjusted. In case of doubt set to 85!
+* **Correction Angle:** This is the angle at which the Advance Angle is automatically adjusted. In case of doubt set to 127!
 
 * **PWM off @freerunning**: not implemented yet!
 

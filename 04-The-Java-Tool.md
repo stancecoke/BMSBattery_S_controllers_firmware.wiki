@@ -16,7 +16,7 @@ This makes sure, that the controller and the motor work together in principle. S
 
 The tool is started by double-clicking on "OSEC Parameter Configurator. jar" in the project directory.
 
-![](https://www.pedelecforum.de/wiki/lib/exe/fetch.php?w=800&tok=e4a899&media=elektrotechnik:crome-b.png)
+![](https://www.pedelecforum.de/wiki/lib/exe/fetch.php?w=600&tok=fbef24&media=elektrotechnik:crome-b_bluosec.png)
 
 ### General parameter settings:  
 

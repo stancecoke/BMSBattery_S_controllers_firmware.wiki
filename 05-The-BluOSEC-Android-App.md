@@ -17,7 +17,7 @@ By wiping to the left you get to the settings. First of all it is important to s
 
 Wiping to the right from the main screen gives you a live view of other parameters that can help you optimize your settings.
 
-## Diagnosing motor startup problems with the app*
+## Diagnosing motor startup problems using the app
 
 * Vertical swipe over the trip monitor in the main dashboard shows a hall order and a phase current monitor/diagram
 * Enable DC static zero in settings (DO NOT RIDE IN THIS MODE!)

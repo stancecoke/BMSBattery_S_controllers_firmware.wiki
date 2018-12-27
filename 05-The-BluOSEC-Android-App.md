@@ -17,3 +17,10 @@ By wiping to the left you get to the settings. First of all it is important to s
 
 Wiping to the right from the main screen gives you a live view of other parameters that can help you optimize your settings.
 
+*Diagnosing motor startup problems with the app*
+
+* Vertical swipe over the trip monitor in the main dashboard shows a hall order and a phase current monitor/diagram
+* Enable DC static zero in settings (DO NOT RIDE IN THIS MODE!)
+* SLOWLY turn the wheel/motor
+* The hall sensor order must be 462315, otherwise you have crossed sensor wires
+* A sine wave should build up in the phase current diagram, look for the angle where it crosses 127 downwards, that's you motor angle -180° (for instance if it crosses at 200°, your motor angle is ~ 200-180=20°)

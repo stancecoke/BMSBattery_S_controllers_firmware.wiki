@@ -23,4 +23,5 @@ Wiping to the right from the main screen gives you a live view of other paramete
 * Enable DC static zero in settings (DO NOT RIDE IN THIS MODE!)
 * SLOWLY turn the wheel/motor
 * The hall sensor order must be 462315, otherwise you have crossed sensor wires
-* A sine wave should build up in the phase current diagram, look for the angle where it crosses 127 downwards, that's you motor angle -180° (for instance if it crosses at 200°, your motor angle is ~ 200-180=20°)
+* A sine wave should build up in the phase current diagram
+* Look for the angle (y-axis) where it crosses 127 (x-axis) downwards, that's you motor angle -180° (for instance if it crosses at 200°, your motor angle is ~ 200-180=20°)

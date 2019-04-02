@@ -34,3 +34,17 @@ A tutorial in german language is available also:
 `C:\Program Files (x86)\STMicroelectronics\st_toolset\stvp`
 
 If not, please adapt the first line of the start_compiling.bat and write_optionbytes.bat according to your file system.
+
+***
+**Q:** Motor doesn't stop when releasing the throttle.
+
+**A:** 
+1. are you testing without load / with the wheel in the air? --> just brake the wheel, then the motor should stop!
+2. is the wheel accelerating again after breaking? Check the setting of "throttle min"
+
+***
+**Q:** the wheel speed is oszillating when testing with no load / wheel in the air
+
+**A:** 
+the motor runs into the speed limit (e.g. 6km/h, 25km/h depending on your settings). The speed control loop works without oszillating when riding. If needed, you can adjust values of "Gain P" an "Gain I"
+

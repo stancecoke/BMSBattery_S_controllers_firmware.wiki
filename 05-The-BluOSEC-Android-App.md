@@ -9,7 +9,7 @@ First, the Bluetooth module must be paired via the Bluetooth settings menu of th
 
 ## Main Screen
 
-Afer starting the app, the main screen appears. Here different parameters are displayed live and the support levels can be switched up and down.
+After starting the app, the main screen appears. Here different parameters are displayed live and the support levels can be switched up and down.
 
 ![main screen](https://www.pedelecforum.de/wiki/lib/exe/fetch.php?w=400&tok=50d6ea&media=elektrotechnik:bluosec_main_screen.png)
 

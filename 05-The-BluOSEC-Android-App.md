@@ -15,10 +15,10 @@ Afer starting the app, the main screen appears. Here different parameters are di
 
 ### Main Screen Widgets
 
-* Speed
-* Current
-* Voltage
-* Current target
+* Speed will either display one or two speeds: On the right side is always the primary speed, either derived from the Motor speed, or in case you have an external (or additional) speedsensor from that. The left side is either the GPS based speed, if you have enably GPS in the settings, or the motor speed in case you have the aformentioned external (or additional) speedsensor.
+* Current is the current current :)
+* Voltage should also be self explanatory
+* Current target it the desired current (this display is becoming more and more useless now that we have the debug panel, so it'll probably be replaced with something else)
 
 ### Main Screen Sub-Widgets
 

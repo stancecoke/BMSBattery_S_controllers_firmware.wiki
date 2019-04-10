@@ -7,20 +7,51 @@ Blue and Red wires on the display  connector need to be shorted for controller s
 
 First, the Bluetooth module must be paired via the Bluetooth settings menu of the smartphone (not in BluOsec!). The PIN (default 1234) must be entered.
 
-### Main Screen
+## Main Screen
 
-Then Blueosec can be started. First the main screen appears. Here different parameters are displayed live and the support levels can be switched up and down. by swiping vertically over the central area above the level switching buttons you can cycle through a few subviews containing trip infos, hall sensor infos and PAS & throttle state infos 
+Afer starting the app, the main screen appears. Here different parameters are displayed live and the support levels can be switched up and down.
 
 ![main screen](https://www.pedelecforum.de/wiki/lib/exe/fetch.php?w=400&tok=50d6ea&media=elektrotechnik:bluosec_main_screen.png)
 
+### Main Screen Widgets
 
-### Settings
+* Speed
+* Current
+* Voltage
+* Current target
+
+### Main Screen Sub-Widgets
+
+By swiping vertically over the central area above the level switching buttons you can cycle through a few subviews containing trip infos, hall sensor infos and PAS & throttle state infos 
+
+
+## Settings
 
 By swiping to the right you get to the settings screen. First of all it is important to select the BT module from the list of available BT devices. The setting options are mostly self-explanatory or analogous to the functions in the Java Tool. However, the scaling of the values is not always identical to those in the Java Tool. 
 
 ![settings screen](https://www.pedelecforum.de/wiki/lib/exe/fetch.php?w=400&tok=f181e8&media=elektrotechnik:bluosec_right_screen.png)
 
-### Debug Panel
+### General Settings (App related)
+
+* TODO
+
+### Im/Export Logs
+
+* TODO
+
+### App (More App settings but controller related)
+
+* TODO
+
+### Basic Contoller Settings (Configure your controller here)
+
+* TODO
+
+### Advanced Controller Settings (Know what you are doing)
+
+* TODO
+
+## Debug Panel
 
 Swiping to the left from the main screen gives you a live view where you can select a lot of additional parameters that can help you optimize and debug your settings.
 

@@ -7,15 +7,23 @@ Blue and Red wires on the display  connector need to be shorted for controller s
 
 First, the Bluetooth module must be paired via the Bluetooth settings menu of the smartphone (not in BluOsec!). The PIN (default 1234) must be entered.
 
-Then Blueosec can be started. First the main screen appears. Here different parameters are displayed live and the support levels can be switched up and down.
+### Main Screen
+
+Then Blueosec can be started. First the main screen appears. Here different parameters are displayed live and the support levels can be switched up and down. by swiping vertically over the central area above the level switching buttons you can cycle through a few subviews containing trip infos, hall sensor infos and PAS & throttle state infos 
 
 ![main screen](https://www.pedelecforum.de/wiki/lib/exe/fetch.php?w=400&tok=50d6ea&media=elektrotechnik:bluosec_main_screen.png)
 
-By wiping to the left you get to the settings. First of all it is important to select the BT module from the list of available BT devices. The setting options are mostly self-explanatory or analogous to the functions in the Java Tool. However, the scaling of the values is not always identical to those in the Java Tool. By wiping upwards you can scroll down to the other options. More detailed information will follow. (hopefully :-))
+
+### Settings
+
+By swiping to the right you get to the settings screen. First of all it is important to select the BT module from the list of available BT devices. The setting options are mostly self-explanatory or analogous to the functions in the Java Tool. However, the scaling of the values is not always identical to those in the Java Tool. 
 
 ![settings screen](https://www.pedelecforum.de/wiki/lib/exe/fetch.php?w=400&tok=f181e8&media=elektrotechnik:bluosec_right_screen.png)
 
-Wiping to the right from the main screen gives you a live view of other parameters that can help you optimize your settings.
+### Debug Panel
+
+Swiping to the left from the main screen gives you a live view where you can select a lot of additional parameters that can help you optimize and debug your settings.
+
 
 ## Diagnosing motor startup problems using the app
 

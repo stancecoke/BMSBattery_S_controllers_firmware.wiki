@@ -22,7 +22,7 @@ Afer starting the app, the main screen appears. Here different parameters are di
 
 ### Main Screen Sub-Widgets
 
-By swiping vertically over the central area above the level switching buttons you can cycle through a few subviews containing trip infos, hall sensor infos and PAS & throttle state infos 
+By swiping vertically over the central area above the level switching buttons you can cycle through a few subviews containing trip infos, hall sensor infos, PAS & throttle as well as motor angle & state infos 
 
 
 ## Settings

@@ -1,5 +1,4 @@
-# Welcome to OSEC!
-## Open Source E-Bike Controller
+# Welcome to OSEC, Open Source E-Bike Controller software
 
 **If you're having trouble and want anyone to help you on the forum make sure you read and understood chapter 7 and 8!**
 

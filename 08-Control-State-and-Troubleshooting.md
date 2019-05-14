@@ -1,6 +1,6 @@
 # The control state
 
-*sfs*
+**If you're having trouble and want anyone to help you on the forum make sure you read and understood the following!**
 
 When connecting via BluOSEC or enabling diagnostics the controller reports its state via *ui16_control_state*.
 In the BluOSEC App you can watch the state field after swiping vertically over the "Trip monitor" pane which will switch through 3 views, "Trip monitor","Phase/Hall infos" and "Details"

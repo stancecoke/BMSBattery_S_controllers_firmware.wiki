@@ -7,7 +7,7 @@ In the BluOSEC App you can watch the state field after swiping vertically over t
 
 ## The control state values
 
-Control state is to be evaluate bitwise. If you don't understand what that means, take a look here:
+Control state is to be evaluated bitwise. If you don't understand what that means, take a look here:
 https://www.wikihow.com/Read-Binary
 
 ### When not braking, bits have the following meaning:

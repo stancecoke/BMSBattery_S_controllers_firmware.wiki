@@ -2,9 +2,7 @@
 
 **If you're having trouble and want anyone to help you on the forum make sure you read and understood chapter 7 and 8!**
 
-**Tutorial**
-
-See pages 01 ... 05
+Newcomers read chapters 1 to 5 .... twice. Many "stupid" questions will be answered afterwards.
 
 A tutorial in german language is available also:
 [German](https://www.pedelecforum.de/wiki/doku.php?id=elektrotechnik:open_source_firmware_fuer_sxxs_ktxx_-controller)

@@ -4,7 +4,7 @@
 
 Newcomers read chapters 1 to 5 .... twice. Many "stupid" questions will be answered afterwards.
 
-A tutorial in german language is available also:
+A tutorial in German is available at:
 [German](https://www.pedelecforum.de/wiki/doku.php?id=elektrotechnik:open_source_firmware_fuer_sxxs_ktxx_-controller)
 
 ***
@@ -12,7 +12,7 @@ A tutorial in german language is available also:
 
 **Q:** Can I use a KT36/48 ZWS type controller
 
-**A:** As the ZWS type has no phase current sensor, you can't use the simplified FOC with it. You can disable FOC in the setup, but the motor will not run with best efficiency in this case. Much energy will be blown into heat.  It's better to use KT36/48 SVP type.
+**A:** As the ZWS type has no phase current sensor, you can't use the simplified FOC with it. You can disable FOC in the setup by checking "Disable Interpolation", but the motor will not run with best efficiency in this case. Some energy will be wasted as heat.  It's better to use KT36/48 SVP type.
 ***
 **Q:** Can I use the controller without a display?
 
@@ -42,8 +42,8 @@ If not, please adapt the first line of the start_compiling.bat and write_optionb
 2. is the wheel accelerating again after breaking? Check the setting of "throttle min"
 
 ***
-**Q:** the wheel speed is oszillating when testing with no load / wheel in the air
+**Q:** the wheel speed is oscillating when testing with no load / wheel in the air
 
 **A:** 
-the motor runs into the speed limit (e.g. 6km/h, 25km/h depending on your settings). The speed control loop works without oszillating when riding. If needed, you can adjust values of "Gain P" an "Gain I"
+the motor runs into the speed limit (e.g. 6km/h, 25km/h depending on your settings). The speed control loop works without oscillating when riding. If needed, you can adjust values of "Gain P" an "Gain I"
 

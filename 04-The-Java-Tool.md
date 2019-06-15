@@ -12,11 +12,11 @@ Prior to flashing, you first have to "unlock" your controller which is done by r
 
 Press the "Write Option Bytes" button once for that purpose. Attention! If this function is selected, the original Kunteng firmware will be irretrievably deleted! Please make sure to find out the correct phase and Hall sensor assignment on the complete system with the original firmware before deleting.
 
-This makes sure, that the controller and the motor work together in principle. Still it can be necessary to swap the wires after flashing the firmware to a different combination. If the motor doesn't start properly with the custom firmware (turns not or only very slowly with noise and high current) try to find the right combination by trial and error. Also test the other peripheral devices such as throttle, PAS and brake lever for correct function on the entire system beforehand!  
+This makes sure, that the controller and the motor work together in principle. Still it can be necessary to swap the wires after flashing the firmware to a different combination. If the motor doesn't start properly with the custom firmware (turns not or only very slowly with noise and high current) try to find the right combination by trial and error. Also test the other peripheral devices such as throttle, PAS and brake lever for correct function on the entire system beforehand! 
 
-The tool is started by double-clicking on "OSEC Parameter Configurator. jar" in the project directory.
+The tool is started by double-clicking on "OSEC Parameter Configurator.jar" in the project directory.
 
-![](https://www.pedelecforum.de/wiki/lib/exe/fetch.php?w=600&tok=fbef24&media=elektrotechnik:crome-b_bluosec.png)
+![](https://i.imgur.com/sSa478Q.png)
 
 ### General parameter settings:  
 
@@ -24,7 +24,7 @@ The tool is started by double-clicking on "OSEC Parameter Configurator. jar" in 
 
 * **Wheel circumference**: Wheel circumference in millimetres, is required to calculate the speed. The setting in the display is ignored.  
 
-* **PAS Timeout**: Time to stop motor after stopping pedaling. Value in 64µs for Motor Speed = Normal, 48µs for Motor Speed = High. Calculation example: 3125*0,000064s = 0,2s  
+* **PAS Timeout**: Time to stop motor after stopping pedalling. Value in 64µs for Motor Speed = Normal, 48µs for Motor Speed = High. Calculation example: 3125*0,000064s = 0,2s  
 
 * **Throttle min**: Voltage at closed throttle or torque signal. Required for adapting the throttle signal to full 8bit resolution of the PWM value. Conversion: 0V corresponds to 0, 5V corresponds to 255 (8bit resolution of the AD converter)  
 
@@ -36,29 +36,21 @@ The tool is started by double-clicking on "OSEC Parameter Configurator. jar" in 
 
 * **Regen Current max**: maximum recuperation current. Calculation analogous to Battery Current calculate max. desired current as negative value.  
 
-* **Motor specific angle**: with this value the timing of the motor control can be changed. As a result, manufacturing inaccuracies of the Hall sensor positions in the motor can be compensated. Only change if the motor starts badly. If unsure start with 0 **(this has changed recently from 213, default angle is no longer -60° but 0°)**  
-
 * **Battery Current cal a**: Factor a in the calibration function. 1A = a/10 * ADC value. Required for internal calculation of the current from the 10bit ADC value. For a 6FET and 12FET controller the value has to be something around 100, for the 18FET about 50.
 
-* **Temperature cal a**: Factor a in the calibration function temperature in °C = a * ADC value + b. For temperature calculation from external sensor connected to pad X4 and GND. Temperature is shown in the LCD3 but not processed to reduce power if temperature is getting to high actually.
-
-* **Temperature cal b**: Factor b in the calibration function temperature in °C = a * ADC value + b. Default values are for a [KTY84](https://endless-sphere.com/forums/viewtopic.php?p=1395558#p1395558) sensor.  
-
-* **GAIN P**: Proportional factor of the PI controller. The higher the value is selected, the higher the risk, that the control starts oszillating.
-
-* **GAIN I**: Integral factor of the PI controller. The smaller the value, the smoother the control runs into the setpoint. Both gain values must be written with a dot as a decimal separator.  
-
 * **Gear ratio**: Ratio of electrical revolutions to wheel revolutions. The value is half the value of P1 for Kunteng displays, since P1 uses the number of magnets and for Gear Ratio, we need the number of pole pairs. Only needed if option Speed sensor = Internal.  
-
-* **PAS threshold**: Threshold for direction detection from the PAS signal. The value should be the arithmetic mean of the reciprocal of the duty cycle of the PAS-signal during forward and reverse rotation. The appropriate value can be determined by trial and error or by looking at the displayed values at turning the pedals forwards and backwards in "Diagnostics" mode, or look at the value of PAS fraction in the BluOSEC app. Set PAS threshold to a value somewhere in the middle between the value at pedaling forwards and the value at pedaling in reverse. The preset 1.7 was determined for a simple PAS with 8 magnets.
-
-* **# Cells**: Number of battery cells connected in series. For 36V systems normally "10", for 24V systems "7", this information is required for the correct display of the bars in the LCD3-display.  
 
 * **Undervoltage**: Undervoltage cutoff value. Calculation: Value in volts times (256/Battery Voltage Calibration). example: 34.3V * (256/70) = 125  
 
 * **Overvoltage**: Overvoltage cutoff value during Regeneration. Calculation: Value in volts times (256/Battery Voltage Calibration). example: 54.0V * (256/70) = 203 
 
 * **Volt Calib:** Used for internal calculation of the voltage from the 8bit ADC value. Must only be changed if the calibration with the preset values obviously does not fit.
+
+* **GAIN P**: Proportional factor of the PI controller. The higher the value is selected, the higher the risk, that the control starts oscillating.
+
+* **GAIN I**: Integral factor of the PI controller. The smaller the value, the smoother the control runs into the setpoint. Both gain values must be written with a dot as a decimal separator.  
+
+* **PAS threshold**: Threshold for direction detection from the PAS signal. The value should be the arithmetic mean of the reciprocal of the duty cycle of the PAS-signal during forward and reverse rotation. The appropriate value can be determined by trial and error or by looking at the displayed values at turning the pedals forwards and backwards in "Diagnostics" mode, or look at the value of PAS fraction in the BluOSEC app. Set PAS threshold to a value somewhere in the middle between the value at pedalling forwards and the value at pedalling in reverse. The preset 1.7 was determined for a simple PAS with 8 magnets.
 
 * **Assist Level 1**: Support factor level 1 in torque sensor and torque simulation mode. Calculated as a percentage with the assist factor / maximum battery current  
 
@@ -68,27 +60,19 @@ The tool is started by double-clicking on "OSEC Parameter Configurator. jar" in 
 
 * **Morse-time 2** and Morse-time 3: see Morse-time 1  
 
+* **TQ Calib**: Factor for calculating the torque sensor support. Calibration factors of the measurement chain are summarized here. Greater value: More support with equal human performance. The value is internally offset with the percentage defined in the Assist level.
+
 * **Ramp end: Duration** of time between two PAS pulses in 64µs (48µs for Motor speed = High), which belongs to the desired limit cadence in torque simulation mode. Value = 60/ ((Wish cadence in 1/min)*Number of PAS magnets*64µs). Example calculation for a limit cadence of 60/min: 60/ (60*16*0,000064)=977  
 
 * **Ramp start:** maximum time that is still fed into the calculation (this influences how fast the startup response is after a standstill)
 
-* **TQ Calib**: Factor for calculating the torque sensor support. Calibration factors of the measurement chain are summarized here. Greater value: More support with equal human performance. The value is internally offset with the percentage defined in the Assist level.
+* **Limit (km/h)**: Overall speed limit  
 
-* **Speed Limit (km/h)**: Self-explanatory  
+* **Without PAS (km/h)**: How fast you can go on motor power without pedalling  
 
-* **Speed Limit without PAS (km/h)**: How fast you can drive without pedaling  
+* **Offroad (km/h)**: The new speed limit when you are in offroad mode and the normal speed limit is overridden (only works if offroading is enabled, see below)
 
-* **Speed Limit with throttle override (km/h)**: How fast the throttle overrides your normal speedlimit (only works if offroading is enabled, see below)
-
-* **Speed sensor -> Internal**: Speed is calculated from the motor commutation. No speed is displayed here for motors with freewheel function when the motor is at standstill.  
-
-* **Speed sensor -> External**: Speed is calculated from external sensor signal. The speed is always correctly displayed here, even when the motor is at a standstill and in the case of middrive motors.
-
-* **Motor Speed** -> Normal: PWM frequency 15.625 kHZ, sufficient for direct drive and most hub and mid-engines.  
-
-* **Motor Speed** -> High: PWM frequency 20.833 kHz, for very fast rotating motors  
-
-* **Enable rotor angle correction:** The automatic adjustment of the advance angle is activated. If a ZVS type is used, the option must remain deactivated. The controller will then not run at optimum efficiency and generate unnecessary heat.
+### Display Options:
 
 * **Display Type -> None**: No display support.
 
@@ -99,15 +83,19 @@ The tool is started by double-clicking on "OSEC Parameter Configurator. jar" in 
 * **Display Type -> KT-LCD3**: Support of Kunteng LCD3, only the speed and wheel size are used. All other settings are currently without function.  
 
 * **Display Type -> Diagnostics**: If this option is activated, the display protocol is not sent via UART, but some selected internal variables. Connect Rx of the display connector to GND (yellow to black) if you don't want to sent any data to the controller, even if you use Tx for diagnostics. These five values are sent as default:  
-1. duty cycle of the PWM (0... 255)  
-2. ERPS  
-3. battery current (10bit AD converter value)  
-4. battery voltage (10bit AD converter value)  
-5. advance angle
+    1. duty cycle of the PWM (0... 255)  
+    2. ERPS  
+    3. battery current (10bit AD converter value)  
+    4. battery voltage (10bit AD converter value)  
+    5. advance angle
 
 ### Ride Options:
 
-* **Bypass PI controll regen @low speed**: This improves the regeneration rate at low speeds, more or less the opposite to "Speed influences Regen Rate"
+* **Dynamic Assist Level**: Using the throttle for a longer period of time will automatically increase the assist factor a bit. After the throttle is released, the assist factor will slowly ramp down again.
+
+* **Enable rotor angle correction:** The automatic adjustment of the advance angle is activated. If a ZVS type is used, the option must remain deactivated. The controller will then not run at optimum efficiency and generate unnecessary heat.
+
+* **Bypass PI control regen @low speed**: This improves the regeneration rate at low speeds, more or less the opposite to "Speed influences Regen Rate"
 
 * **Torquesensor**: This is a mode switch. In TQ sensor mode PAS activity and throttle are handled differently as you do both at the same time with your feet.
 
@@ -117,26 +105,48 @@ The tool is started by double-clicking on "OSEC Parameter Configurator. jar" in 
 
 * **Brake disables Offroad**: Offroad mode is disabled after braking for 5 seconds
 
-* **digital regen**: regen is activated by the brake lever switch, otherwise linear regen via an analog voltage on pad X4, you can use an additional thumb throttle for example
+* **Regen Digital**: regen is activated by the brake lever switch, otherwise linear regen via an analog voltage on pad X4, you can use an additional thumb throttle for example
 
-* **Speed influences Regen Rate**: more regen tha faster you are
+* **Speed influences Regen Rate**: more regen the faster you are going
 
 * **Speed influences TQ sensor**: more power the faster you are (only in TQ sensor mode)
 
-* **PAS inverted**: Switch the direction, if motor runs only while pedaling in reverse
+* **PAS inverted**: Switch the direction, if motor runs only while pedalling in reverse
 
-* **Dynamic Assist Level**: Using the throttle for a longer period of time will automatically increase the assist factor a bit. After the throttle is released, the assist factor will slowly ramp down again.
+* **Power Based Control**: ?
+
+* **Idle Disables Offroad**: ?
+
+* **External Speed Sensor**: If enabled, speed is calculated from external sensor signal. The speed is always correctly displayed here, even when the motor is at a standstill and in the case of middrive motors. If disabled (left unchecked), speed is calculated from the motor commutation. No speed will display for motors with freewheel function if motor is not moving.
+
+* **Switch to 360 degree interpol**: ?
+
+* **High Speed Motor**: If activated, PWM frequency 20.833 kHz, for very fast rotating motors. If disabled (unchecked), PWM frequency 15.625 kHZ, sufficient for direct drive and most hub and mid-engines.  
 
 
 ### Expert settings, please only change these values if you know what you are doing!
 
-* **Hall Angle 4:** Defines the rotor angle assigned to Hall pattern 4. Usually does not need to be changed. This can be used to compensate for manufacturing inaccuracies in the Hall sensor positioning, which can manifest themselves, for example, in noisy running or vibrations. In the BluOsec App, the phase current display indicates in which direction the angle must be changed in order to achieve a smoother run. In the hall order diagram there are also suggestions on how to change the angles (left column) based on actual pwm cycyles in each phase (right column)
+* **Hall Angle 4:** Defines the rotor angle assigned to Hall pattern 4. (Hall patterns shown [here](https://opensourceebikefirmware.bitbucket.io/development/Motor_control--BLDC_6_steps.html)) Usually does not need to be changed. This can be used to compensate for manufacturing inaccuracies in the Hall sensor positioning, which can manifest themselves, for example, in noisy running or vibrations. In the BluOsec App, the phase current display indicates in which direction the angle must be changed in order to achieve a smoother run. In the hall order diagram there are also suggestions on how to change the angles (left column) based on actual pwm cycles in each phase (right column)
 
-* **Hall Angle 1 ... 6:** analog Hall Angle 4
+Note that these values are between 0 and 255. Therefore, the default values of 1, 43, 86, 128, etc, actually correspond to the degree angles 0, 60, 120, 180, etc.
 
-* **Correction Angle:** This is the angle at which the Advance Angle is automatically adjusted. In case of doubt set to 127!
+* **Hall Angle 1 ... 6:** Analogous to Hall Angle 4
 
-* **PWM off @freerunning**: not implemented yet!
+* **Correction Angle:** This is the angle at which the Advance Angle is automatically adjusted. In case of doubt set to 127! This value is also between 0-255, so the default value of 127 means 180 degrees.
+
+* **Motor specific angle**: Using this value, the timing of the motor control can be changed. As a result, manufacturing inaccuracies of the Hall sensor positions in the motor can be compensated. Only change if the motor starts badly. If unsure start with 0 **(this has changed recently from 213, default angle is no longer -60° but 0°)**  
+
+This value is between 0-255, representing 0-360 degrees.
+
+* **Motor anti-jitter (@60 degree interpol)**: ?
+
+* **Disable Interpolation**: This disables interpolation, which should be done for any ZWS type controllers (like the KT48ZWSRD). Enabling this option on the ZWS type controllers will result in lots of vibration and noise from the motor.
+
+* **Disable 60 degree Interpolation**: ?
+
+* **PWM off @coast**: not implemented yet!
+
+* **DC Static Zero**: ?
 
 ## Actual flashing:
 

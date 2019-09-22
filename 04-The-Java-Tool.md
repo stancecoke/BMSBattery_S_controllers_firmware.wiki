@@ -113,13 +113,16 @@ The tool is started by double-clicking on "OSEC Parameter Configurator.jar" in t
 
 * **PAS inverted**: Switch the direction, if motor runs only while pedalling in reverse
 
-* **Power Based Control**: ?
+* **Power Based Control**: Switches from current regulation control to power regulation (the lower voltage the more current you get for the same assist %)
 
-* **Idle Disables Offroad**: ?
+* **Idle Disables Offroad**: If offroad has been enabled, this disables it after one minute of inactivity /standstill.
 
 * **External Speed Sensor**: If enabled, speed is calculated from external sensor signal. The speed is always correctly displayed here, even when the motor is at a standstill and in the case of middrive motors. If disabled (left unchecked), speed is calculated from the motor commutation. No speed will display for motors with freewheel function if motor is not moving.
 
-* **Switch to 360 degree interpol**: ?
+* **Switch to 360 degree interpol**: Normally the controller interpolates PWM between hall sensor signals, that is 60° interpolation
+
+This option switches to 360° at 60 ERPS (iirc). The faster the motor is spinning the more likely 60° interpolation is going to interpolate "rough" / incorrect especially if you have high gear ratio / high speed motor. Then there are only 7 or 8 steps left within 60° and you might get noticeable rounding errors.
+
 
 * **High Speed Motor**: If activated, PWM frequency 20.833 kHz, for very fast rotating motors. If disabled (unchecked), PWM frequency 15.625 kHZ, sufficient for direct drive and most hub and mid-engines.  
 
@@ -138,15 +141,15 @@ Note that these values are between 0 and 255. Therefore, the default values of 1
 
 This value is between 0-255, representing 0-360 degrees.
 
-* **Motor anti-jitter (@60 degree interpol)**: ?
+* **Motor anti-jitter (@60 degree interpol)**: Relates to 360 degree interpol. if there are big rounding errors the interpolation might calculate the motor is at for instance 125° and then comes the next hall signal change that says 120° normally the controller would now go back on his wavetable which you can feel as "stutter" or whatever the right word is :) With this option it just stays where it is until interpolation catches up again.
 
 * **Disable Interpolation**: This disables interpolation, which should be done for any ZWS type controllers (like the KT48ZWSRD). Enabling this option on the ZWS type controllers will result in lots of vibration and noise from the motor.
 
-* **Disable 60 degree Interpolation**: ?
+* **Disable 60 degree Interpolation**: Similar to Switch to 360 but interpolation goes to 360° right after startup.
 
 * **PWM off @coast**: not implemented yet!
 
-* **DC Static Zero**: ?
+* **DC Static Zero**: Fixes the duty cycle statically so you create a lot of current through the controllers sensor when turning the wheel by hand. You can then read you motor angle from the diagram. If you accidentally ride with this option enabled you'll probably fry some components.
 
 ## Actual flashing:
 

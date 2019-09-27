@@ -32,7 +32,7 @@ The tool is started by double-clicking on "OSEC Parameter Configurator.jar" in t
 
 * **Battery Current max**: maximum battery current. Calculation: Value = desired current in ampere multiplied by the value from field Battery Current cal a. Example with the default values for limiting to 15A: 15A *10 = 150
 
-* **Phase Current max**: maximum phase current. Calculation like Battery Current max. The phase current is derived from the formula phase current = battery current / duty cycle internally.  
+* **Phase Current max**: maximum phase current. Calculation like Battery Current max. The phase current is derived from the formula phase current = battery current / duty cycle internally. Phase Current max must be much higher than Battery current max, e.g. 1.5 or 2.0 times higher. 
 
 * **Regen Current max**: maximum recuperation current. Calculation analogous to Battery Current calculate max. desired current as negative value.  
 

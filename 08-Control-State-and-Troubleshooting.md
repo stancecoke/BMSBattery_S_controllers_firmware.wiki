@@ -22,6 +22,9 @@ https://www.wikihow.com/Read-Binary
 * 128 phase current limiting
 * 256 *ui32_dutycycle* is set to zero via *ui16_aca_experimental_flags* (experimental, dangerous, only for finding the correct motor angle while turning the wheel by hand)
 * 512 experimental PWM power off is enabled
+* 1024 motor speed to high (erps higher than erps limit)
+* 2048 undervoltage
+* 4096 overvoltage
 
 Example: 34 is 32+2 meaning you are:
 

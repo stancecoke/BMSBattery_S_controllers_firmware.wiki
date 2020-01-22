@@ -30,13 +30,13 @@ The tool is started by double-clicking on "OSEC Parameter Configurator.jar" in t
 
 * **Throttle max**: Voltage at full throttle or full deflection of the torque signal, explanation analogous to Throttle min   
 
-* **Battery Current max**: maximum battery current. Calculation: Value = desired current in ampere multiplied by the value from field Battery Current cal a. Example with the default values for limiting to 15A: 15A *10 = 150
+* **Battery Current max**: maximum battery current. Calculation: Value = desired current in ampere multiplied by the value from field Battery Current cal a devided by 10. Example with the default values for limiting to 15A: 15A *100/10 = 150
 
 * **Phase Current max**: maximum phase current. Calculation like Battery Current max. The phase current is derived from the formula phase current = battery current / duty cycle internally. Phase Current max must be much higher than Battery current max, e.g. 1.5 or 2.0 times higher. 
 
 * **Regen Current max**: maximum recuperation current. Calculation analogous to Battery Current calculate max. desired current as negative value.  
 
-* **Battery Current cal a**: Factor a in the calibration function. 1A = a/10 * ADC value. Required for internal calculation of the current from the 10bit ADC value. For a 6FET and 12FET controller the value has to be something around 100, for the 18FET about 50.
+* **Battery Current cal a**: Factor a in the calibration function. ADC value = calA * battery current + calB. calB is measured automatically at starup. Required for internal calculation of the current from the 10bit ADC value. For a 6FET and 12FET controller the value has to be something around 100, for the 18FET about 50.
 
 * **Gear ratio**: Ratio of electrical revolutions to wheel revolutions. The value is half the value of P1 for Kunteng displays, since P1 uses the number of magnets and for Gear Ratio, we need the number of pole pairs. Only needed if option Speed sensor = Internal.  
 

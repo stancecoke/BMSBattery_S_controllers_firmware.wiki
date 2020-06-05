@@ -47,3 +47,11 @@ If not, please adapt the first line of the start_compiling.bat and write_optionb
 **A:** 
 the motor runs into the speed limit (e.g. 6km/h, 25km/h depending on your settings). The speed control loop works without oscillating when riding. If needed, you can adjust values of "Gain P" an "Gain I"
 
+***
+**Q:** My Kunteng Display (LCD3, LCD5, etc.) is not working.
+
+**A:** 
+The Kunteng Displays are using XOR Checksums with various final XOR values. New values appear from time to time. You can check your used value with this little tool:
+https://onlinegdb.com/Bk9HMKP3I
+click on fork and edit the array with your values.
+

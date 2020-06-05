@@ -52,6 +52,6 @@ the motor runs into the speed limit (e.g. 6km/h, 25km/h depending on your settin
 
 **A:** 
 The Kunteng Displays are using XOR Checksums with various final XOR values. New values appear from time to time. You can check your used value with this little tool:
-https://onlinegdb.com/Bk9HMKP3I
+https://onlinegdb.com/Bk9HMKP3I  
 click on fork and edit the array with your values.
 

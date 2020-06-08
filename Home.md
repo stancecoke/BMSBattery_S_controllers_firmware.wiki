@@ -1,6 +1,6 @@
 # Welcome to OSEC, Open Source E-Bike Controller software
 
-**If you're having trouble and want anyone to help you on the forum make sure you read and understood chapter 7 and 8!**
+* Read and understood chapter 7 and 8 before asking for help on the [forum](https://endless-sphere.com/forums/viewtopic.php?f=30&t=87870) or opening a [github issue](https://github.com/stancecoke/BMSBattery_S_controllers_firmware/issues)
 
 Newcomers read chapters 1 to 5 .... twice. Many "stupid" questions will be answered afterwards.
 

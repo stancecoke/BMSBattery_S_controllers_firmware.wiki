@@ -2,9 +2,9 @@
 
 * Read and understood chapter 7 and 8 before asking for help on the [forum](https://endless-sphere.com/forums/viewtopic.php?f=30&t=87870) or opening a [github issue](https://github.com/stancecoke/BMSBattery_S_controllers_firmware/issues)
 
-Newcomers read chapters 1 to 5 .... twice. Many "stupid" questions will be answered afterwards.
+* Newcomers read chapters [1](https://github.com/stancecoke/BMSBattery_S_controllers_firmware/wiki/01-Hardware-needed) to [5](https://github.com/stancecoke/BMSBattery_S_controllers_firmware/wiki/05-The-BluOSEC-Android-App) .... twice. Many "stupid" questions will be answered afterwards.
 
-A tutorial in German is available at:
+* A tutorial in German is available at:
 [German](https://www.pedelecforum.de/wiki/doku.php?id=elektrotechnik:open_source_firmware_fuer_sxxs_ktxx_-controller)
 
 ***

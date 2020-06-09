@@ -1,6 +1,6 @@
 A few steps are required to set up the software. But they should also be feasible for inexperienced computer users: -).  
 
-1. download and install [Java Runtime Environment](https://java.com/de/download/)  
+1. download and install [Java Runtime Environment](https://java.com/en/download/)  
 
 2. download and install [SDCC](https://sourceforge.net/projects/sdcc/files/latest/download).   Make sure, that the checkbox for setting the path is activated.  
 

@@ -36,7 +36,7 @@ The tool is started by double-clicking on "OSEC Parameter Configurator.jar" in t
 
 * **Regen Current max**: maximum recuperation current. Calculation analogous to Battery Current calculate max. desired current as negative value.  
 
-* **Battery Current cal a**: Factor a in the calibration function. Battery current = calA * ADC value  + calB. calB is measured automatically at starup. Required for internal calculation of the current from the 10bit ADC value. For a 6FET and 12FET controller the value has to be something around 100, for the 18FET about 50.
+* **Battery Current cal a**: Factor a in the calibration function. Battery current = calA * ADC value  - calB. calB is measured automatically at starup. Required for internal calculation of the current from the 10bit ADC value. For a 6FET and 12FET controller the value has to be something around 100, for the 18FET about 50.
 
 * **Gear ratio**: Ratio of electrical revolutions to wheel revolutions. The value is half the value of P1 for Kunteng displays, since P1 uses the number of magnets and for Gear Ratio, we need the number of pole pairs. Only needed if option Speed sensor = Internal.  
 

@@ -160,3 +160,12 @@ This value is between 0-255, representing 0-360 degrees.
 **Write Option Bytes button**: Remove the write protection of a new controller. Attention, this function deletes the original firmware of Kunteng and cannot be undone! This function only has to be executed once per controller.
 
 
+## Some comments for optimizing parameters for your specific motor:
+
+To find the right value for Motor Specific Angle:
+* Set all speed limits to 100, set Gear Ratio to 100. This makes sure, that no speedlimit cuts the power at high rpms.
+(Note: If you set these values via BLUOSEC App, go with max. Values of '80'; '100' seems to cause overflow and you are back at '20' in the App)
+
+* Than change the motor specific angle in steps of 5 in both directions starting from zero (0, 5, 10 .... 255, 250, 245) until 20 and 235.
+Look at the current draw with wheel in the air at full throttle. The setting with the lowest current is the best. 
+If you found the optimum, you can finetune with steps of 1.

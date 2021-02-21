@@ -65,3 +65,10 @@ Swiping to the left from the main screen gives you a live view where you can sel
 * A sine wave should build up in the phase current diagram, that's the back emf
 * If there is nothing happening in the diagram at all, either your controller is not a sine wave controller (no phase current sensor) or the sensor is shorted with a solder blob (seen on 12FET controllers)
 * Look for the angle (y-axis) where it crosses 127 (x-axis) downwards, that's you motor angle -180° (for instance if it crosses at 200°, your motor angle is ~ 200-180=20°)
+
+## Notes from a user on using this App in connection with the Master Branch: 
+
+BluOsec App is a great tool to efficiently finetune motor-parameters for initial motor setup i.e. on a motor test bench. 
+But when actually using the setup / driving, it did not work properly for me: I.e. the controller does not react consistenly / realtime on the throttle input etc.
+This is also mentioned in the related endless sphere thread: 
+" ...It's known that it freezes sometimes. A bugfix is implemented in the branch Torque from X4. It can be applied to the master also: Avoid float operations and divisions...." 

@@ -13,6 +13,7 @@
 **Q:** Can I use a KT36/48 ZWS type controller
 
 **A:** As the ZWS type has no phase current sensor, you can't use the simplified FOC with it. You can disable FOC in the setup by checking "Disable Interpolation", but the motor will not run with best efficiency in this case. Some energy will be wasted as heat.  It's better to use KT36/48 SVP type.
+A phase current sensor can maybe be installed in your ZWS controller. This will not make it a sine wave controller immediately, but it will when uploading the firmware. Choose a logic amperage value of the sensor.
 ***
 **Q:** Can I use the controller without a display?
 

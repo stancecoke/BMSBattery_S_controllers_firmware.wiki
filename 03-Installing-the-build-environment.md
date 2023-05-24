@@ -2,7 +2,7 @@ A few steps are required to set up the software. But they should also be feasibl
 
 1. download and install [Java Runtime Environment](https://java.com/en/download/)  
 
-2. download and install [SDCC](https://sourceforge.net/projects/sdcc/files/latest/download).   Make sure, that the checkbox for setting the path is activated.  
+2. download and install [SDCC](https://sourceforge.net/projects/sdcc/files/sdcc-win64/4.1.0/). Make sure, that the SDCC version is 4.1.0 and that the checkbox for setting the path is activated.  
 
 3. download or clone the [Github repository](https://github.com/stancecoke/BMSBattery_S_controllers_firmware) and unpack it to the desired location, in the simplest case directly to C: \  
 

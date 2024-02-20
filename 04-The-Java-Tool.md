@@ -8,7 +8,7 @@ All "grey" parameters can be changed via the BluOSEC Android App at runtime. To 
 
 After having configured the firmware, you can then flash the fully configured firmware via the same Java tool.
 
-Prior to flashing, you first have to "unlock" your controller which is done by removing the write protection from the controller.
+Prior to flashing, you first have to "unlock" your controller which is done by removing the write protection from the controller and settings needed optionbytes.
 
 Press the "Write Option Bytes" button once for that purpose. Attention! If this function is selected, the original Kunteng firmware will be irretrievably deleted! Please make sure to find out the correct phase and Hall sensor assignment on the complete system with the original firmware before deleting.
 
@@ -157,7 +157,7 @@ This value is between 0-255, representing 0-360 degrees.
 
 **Write Configuration button**: The set parameters are written to the file "config. h" and the compilation of the code and then the flash process is started. The controller must be connected to the STLink-V2. Flashing can be observed by the blinking LED in the STLink-V2.  
 
-**Write Option Bytes button**: Remove the write protection of a new controller. Attention, this function deletes the original firmware of Kunteng and cannot be undone! This function only has to be executed once per controller.
+**Write Option Bytes button**: Remove the write protection of a new controller. Attention, this function deletes the original firmware of Kunteng and cannot be undone! This function only has to be executed when the controller is locked or when option bytes are set to microcontroller default.
 
 
 ## Some comments for optimizing parameters for your specific motor:

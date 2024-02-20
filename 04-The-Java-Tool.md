@@ -8,7 +8,7 @@ All "grey" parameters can be changed via the BluOSEC Android App at runtime. To 
 
 After having configured the firmware, you can then flash the fully configured firmware via the same Java tool.
 
-Prior to flashing, you first have to "unlock" your controller which is done by removing the write protection from the controller and settings needed optionbytes.
+Prior to flashing, you first have to "unlock" your controller which is done by removing the write protection from the controller and setting needed optionbytes.
 
 Press the "Write Option Bytes" button once for that purpose. Attention! If this function is selected, the original Kunteng firmware will be irretrievably deleted! Please make sure to find out the correct phase and Hall sensor assignment on the complete system with the original firmware before deleting.
 
